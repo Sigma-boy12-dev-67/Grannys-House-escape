@@ -1,4 +1,4 @@
-# Granny's House - 3D Escape Game
+# Granny's House - 3D Escape Game | escape granny
 
 A Granny-style horror escape game built with **Three.js** + **Vite**. 5 floors, 5 rooms per floor,
 3 keys, 3 locks on the front door, and one very angry old lady.
