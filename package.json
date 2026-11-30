@@ -1,0 +1,18 @@
+{
+  "name": "grannys-house-escape",
+  "version": "1.0.0",
+  "description": "A 3D horror escape game: 5 floors, 5 rooms each, 3 keys, one angry granny.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}
